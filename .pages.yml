@@ -1,0 +1,318 @@
+media:
+  input: images
+  output: /images
+content:
+- name: content
+  label: محتوى الموقع
+  type: file
+  path: content.json
+  fields:
+  - name: header
+    label: الهيدر والقائمة
+    type: object
+    fields:
+    - name: logo
+      label: الاسم في الهيدر
+      type: object
+      fields:
+      - name: first
+        label: الاسم الأول
+        type: string
+      - name: second
+        label: الاسم الثاني (غامق)
+        type: string
+    - name: navLabel
+      label: وصف قائمة التنقل لقارئ الشاشة
+      type: string
+    - name: nav
+      label: روابط التنقل
+      type: object
+      list: true
+      fields:
+      - name: label
+        label: النص
+        type: string
+        required: true
+      - name: href
+        label: 'الرابط مثل #about أو #services أو #work أو #contact'
+        type: string
+        required: true
+    - name: cta
+      label: زر الهيدر
+      type: object
+      fields:
+      - name: label
+        label: النص
+        type: string
+      - name: href
+        label: الرابط
+        type: string
+  - name: hero
+    label: القسم الرئيسي
+    type: object
+    fields:
+    - name: eyebrow
+      label: السطر اللاتيني الصغير
+      type: string
+    - name: title
+      label: العنوان الكبير
+      type: object
+      fields:
+      - name: line1
+        label: السطر الأول
+        type: string
+      - name: accent
+        label: الكلمة الذهبية
+        type: string
+      - name: rest
+        label: بقية السطر الثاني
+        type: string
+    - name: lead
+      label: النص التعريفي تحته
+      type: text
+    - name: buttons
+      label: الأزرار
+      type: object
+      list: true
+      fields:
+      - name: label
+        label: النص
+        type: string
+      - name: href
+        label: الرابط
+        type: string
+    - name: collage
+      label: صور الكولاج (أربع صور)
+      type: object
+      list: true
+      fields:
+      - name: image
+        label: الصورة
+        type: image
+      - name: alt
+        label: وصف الصورة
+        type: string
+    - name: stats
+      label: شريط الأرقام
+      type: object
+      list: true
+      fields:
+      - name: value
+        label: الرقم أو الكلمة
+        type: string
+      - name: label
+        label: الوصف
+        type: string
+  - name: about
+    label: نبذة عني
+    type: object
+    fields:
+    - name: index
+      label: رقم القسم
+      type: string
+    - name: title
+      label: عنوان القسم
+      type: string
+    - name: eyebrow
+      label: السطر اللاتيني
+      type: string
+    - name: lead
+      label: الجملة الأولى (غامقة)
+      type: text
+    - name: paragraphs
+      label: الفقرات
+      type: text
+      list: true
+    - name: portrait
+      label: مساحة الصورة الشخصية
+      type: object
+      fields:
+      - name: photo
+        label: الصورة الشخصية، اتركها فارغة لإظهار لوحة المونوجرام
+        type: image
+      - name: alt
+        label: وصف الصورة
+        type: string
+      - name: panelLabel
+        label: وصف لوحة المونوجرام لقارئ الشاشة
+        type: string
+      - name: monogram
+        label: الحروف في اللوحة
+        type: string
+      - name: caption
+        label: السطر تحت الحروف
+        type: string
+    - name: details
+      label: جدول البيانات
+      type: object
+      list: true
+      fields:
+      - name: label
+        label: العنوان
+        type: string
+      - name: value
+        label: القيمة
+        type: string
+  - name: services
+    label: الخدمات
+    type: object
+    fields:
+    - name: index
+      label: رقم القسم
+      type: string
+    - name: title
+      label: عنوان القسم
+      type: string
+    - name: eyebrow
+      label: السطر اللاتيني
+      type: string
+    - name: items
+      label: الخدمات الأربع
+      type: object
+      list: true
+      fields:
+      - name: number
+        label: الرقم
+        type: string
+      - name: title
+        label: اسم الخدمة
+        type: string
+      - name: body
+        label: الوصف
+        type: text
+  - name: work
+    label: الأعمال
+    type: object
+    fields:
+    - name: index
+      label: رقم القسم
+      type: string
+    - name: title
+      label: عنوان القسم
+      type: string
+    - name: eyebrow
+      label: السطر اللاتيني
+      type: string
+    - name: filtersLabel
+      label: وصف أزرار التصفية لقارئ الشاشة
+      type: string
+    - name: allLabel
+      label: نص زر الكل
+      type: string
+    - name: countSuffix
+      label: 'كلمة العدد بعد الرقم، مثل: أعمال'
+      type: string
+    - name: groups
+      label: مجموعات الأعمال
+      type: object
+      list: true
+      fields:
+      - name: id
+        label: المعرّف بحروف إنجليزية، يُستخدم في التصفية
+        type: string
+      - name: label
+        label: اسم المجموعة، يظهر في زر التصفية
+        type: string
+      - name: eyebrow
+        label: السطر اللاتيني
+        type: string
+      - name: columns
+        label: عدد الأعمدة
+        type: select
+        options:
+          values:
+          - 2
+          - 3
+          - 4
+      - name: countText
+        label: نص العدد، اتركه فارغًا للعدّ التلقائي
+        type: string
+      - name: pieces
+        label: الأعمال داخل المجموعة
+        type: object
+        list: true
+        fields:
+        - name: image
+          label: الصورة
+          type: image
+        - name: title
+          label: اسم العمل
+          type: string
+        - name: tag
+          label: التصنيف الصغير
+          type: string
+        - name: alt
+          label: وصف الصورة
+          type: text
+        - name: width
+          label: عرض الصورة الأصلي (نسبة العرض)
+          type: number
+        - name: height
+          label: ارتفاع الصورة الأصلي (نسبة الارتفاع)
+          type: number
+        - name: feature
+          label: صورة مميزة (أكبر)
+          type: boolean
+      - name: moreLink
+        label: بطاقة بيهانس (اختياري)
+        type: object
+        fields:
+        - name: eyebrow
+          label: السطر اللاتيني
+          type: string
+        - name: title
+          label: النص
+          type: string
+        - name: url
+          label: الرابط المكتوب
+          type: string
+        - name: href
+          label: الرابط الفعلي
+          type: string
+  - name: contact
+    label: التواصل
+    type: object
+    fields:
+    - name: eyebrow
+      label: السطر اللاتيني
+      type: string
+    - name: title
+      label: العنوان
+      type: object
+      fields:
+      - name: line1
+        label: السطر الأول
+        type: string
+      - name: line2Start
+        label: بداية السطر الثاني
+        type: string
+      - name: accent
+        label: الكلمة الذهبية
+        type: string
+    - name: line
+      label: السطر التعريفي
+      type: text
+    - name: links
+      label: وسائل التواصل
+      type: object
+      list: true
+      fields:
+      - name: label
+        label: الاسم
+        type: string
+      - name: value
+        label: ما يُعرض
+        type: string
+      - name: href
+        label: الرابط
+        type: string
+  - name: footer
+    label: الفوتر
+    type: object
+    fields:
+    - name: name
+      label: الاسم
+      type: string
+    - name: latin
+      label: السطر اللاتيني
+      type: string
