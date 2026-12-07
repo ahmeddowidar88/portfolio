@@ -1,7 +1,7 @@
 {
   "header": {
     "logo": {
-      "first": "أحمد",
+      "first": "أحمد محمد",
       "second": "دويدار"
     },
     "navLabel": "أقسام الموقع",
@@ -31,11 +31,11 @@
   "hero": {
     "eyebrow": "Graphic Designer & Vector Artist",
     "title": {
-      "line1": "أرسم الفكرة",
-      "accent": "وأطبعها",
-      "rest": "بإتقان"
+      "line1": "رؤية إبداعية بتفاصيل استثنائية",
+      "accent": " بتفاصيل",
+      "rest": "استثنائية"
     },
-    "lead": "أحمد محمد دويدار، مصمم جرافيك ورسام فيكتور. من الرسمة الأولى حتى الطباعة، أصمم أعمالًا تُرى وتُشترى.",
+    "lead": "أحمد محمد دويدار، مصمم جرافيك وفنان فيكتور، أحوّل الأفكار إلى تجارب بصرية متفرّدة، تجمع بين الإبداع الفني، ودقة التفاصيل، واحترافية التنفيذ",
     "buttons": [
       {
         "label": "شاهد أعمالي",
@@ -48,20 +48,16 @@
     ],
     "collage": [
       {
-        "image": "images/ather2.jpg",
-        "alt": ""
+        "image": "/images/ather2.jpg"
       },
       {
-        "image": "images/web.jpg",
-        "alt": ""
+        "image": "/images/web.jpg"
       },
       {
-        "image": "images/croc.jpg",
-        "alt": ""
+        "image": "/images/croc.jpg"
       },
       {
-        "image": "images/lion.jpg",
-        "alt": ""
+        "image": "/images/lion.jpg"
       }
     ],
     "stats": [
@@ -89,7 +85,6 @@
       "تخرجت عام ٢٠٢٥ في كلية الحاسبات ونظم المعلومات، وهذا ما يجعل عملي يجمع بين عين المصمم ومنطق المبرمج. وأشغّل ماكينة DTF بنفسي، فأعرف كيف يتحول الملف إلى منتج في اليد."
     ],
     "portrait": {
-      "photo": "",
       "alt": "أحمد محمد دويدار",
       "panelLabel": "مساحة صورة أحمد دويدار",
       "monogram": "أ.د",
@@ -114,7 +109,7 @@
       },
       {
         "label": "العمل الحالي",
-        "value": "مصمم طباعة في راجي كيدز"
+        "value": "مصمم طباعة في Raji Kids"
       },
       {
         "label": "الأدوات",
@@ -161,31 +156,30 @@
         "id": "tees",
         "label": "تيشيرتات فيكتور",
         "eyebrow": "Vector T-shirts",
-        "columns": 3,
-        "countText": "",
+        "columns": "3",
         "pieces": [
           {
+            "image": "/images/lion.jpg",
             "title": "الأسد — ATTITUDE",
             "tag": "Illustrator",
-            "image": "images/lion.jpg",
             "alt": "رسم فيكتور لرأس أسد مع كلمة ATTITUDE على خلفية بيضاء",
             "width": 1,
             "height": 1,
             "feature": false
           },
           {
+            "image": "/images/croc.jpg",
             "title": "التمساح — CROCODILE",
             "tag": "Illustrator",
-            "image": "images/croc.jpg",
             "alt": "رسم فيكتور لتمساح يقود دراجة نارية، تصميم تيشيرت",
             "width": 1600,
             "height": 1479,
             "feature": false
           },
           {
+            "image": "/images/nf.jpg",
             "title": "The North Face × LongBeach",
             "tag": "Print",
-            "image": "images/nf.jpg",
             "alt": "تصميمان لتيشيرتات: جبل نورث فيس وشاطئ لونج بيتش",
             "width": 1600,
             "height": 1035,
@@ -197,22 +191,22 @@
         "id": "brand",
         "label": "هويات وشعارات",
         "eyebrow": "Branding & Logos",
-        "columns": 2,
+        "columns": "2",
         "countText": "عملان",
         "pieces": [
           {
+            "image": "/images/logo.jpg",
             "title": "دار الحق — شعار بثلاث معالجات",
             "tag": "Logo",
-            "image": "images/logo.jpg",
             "alt": "ثلاث معالجات لشعار دار الحق على خلفية بيضاء",
             "width": 1600,
             "height": 817,
             "feature": false
           },
           {
+            "image": "/images/nile.jpg",
             "title": "بن النيل × ArtX — تغليف",
             "tag": "Identity",
-            "image": "images/nile.jpg",
             "alt": "مجموعة عبوات قهوة بن النيل مع شريط الهوية",
             "width": 1600,
             "height": 800,
@@ -224,76 +218,75 @@
         "id": "ads",
         "label": "إعلانات",
         "eyebrow": "Advertising",
-        "columns": 4,
-        "countText": "",
+        "columns": "4",
         "pieces": [
           {
+            "image": "/images/ather1.jpg",
             "title": "أثير — Noir · حملة النار",
             "tag": "Campaign",
-            "image": "images/ather1.jpg",
             "alt": "إعلان عطر أثير نوار: رجل بجوار النار وزجاجة العطر",
             "width": 1,
             "height": 1,
             "feature": true
           },
           {
+            "image": "/images/ather2.jpg",
             "title": "أثير — Noir · حملة البحر",
             "tag": "Campaign",
-            "image": "images/ather2.jpg",
             "alt": "إعلان عطر أثير نوار: رجل في سيارة على البحر",
             "width": 1,
             "height": 1,
             "feature": false
           },
           {
+            "image": "/images/erp1.jpg",
             "title": "ArtX — إعلان نظام ERP",
             "tag": "Social ad",
-            "image": "images/erp1.jpg",
             "alt": "إعلان لنظام ERP من ArtX مع رجل يسير على طريق مضيء",
             "width": 1,
             "height": 1,
             "feature": false
           },
           {
+            "image": "/images/erp2.jpg",
             "title": "ArtX — نظام ERP · المميزات",
             "tag": "Social ad",
-            "image": "images/erp2.jpg",
             "alt": "إعلان نظام ERP يعرض مميزات النظام وأرقام التواصل",
             "width": 1,
             "height": 1,
             "feature": false
           },
           {
+            "image": "/images/n1.jpg",
             "title": "بن النيل — كوب القهوة",
             "tag": "Social ad",
-            "image": "images/n1.jpg",
             "alt": "إعلان قهوة بن النيل: كوب قهوة على طاولة خشب أمام النيل",
             "width": 1,
             "height": 1,
             "feature": false
           },
           {
+            "image": "/images/n2.jpg",
             "title": "بن النيل — الحبوب",
             "tag": "Social ad",
-            "image": "images/n2.jpg",
             "alt": "إعلان قهوة بن النيل: وعاء حبوب قهوة أمام النيل",
             "width": 1,
             "height": 1,
             "feature": false
           },
           {
+            "image": "/images/n3.jpg",
             "title": "بن النيل — الكيس",
             "tag": "Social ad",
-            "image": "images/n3.jpg",
             "alt": "إعلان قهوة بن النيل: كيس القهوة ٢٥٠ جرام",
             "width": 1,
             "height": 1,
             "feature": false
           },
           {
+            "image": "/images/web.jpg",
             "title": "We Build Website — ArtX",
             "tag": "ArtX · Ad",
-            "image": "images/web.jpg",
             "alt": "إعلان We Build Website لاستوديو ArtX مع صور مواقع",
             "width": 1,
             "height": 1,
