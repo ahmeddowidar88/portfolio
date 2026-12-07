@@ -338,5 +338,21 @@
   "footer": {
     "name": "أحمد محمد دويدار",
     "latin": "© 2026 Ahmed Dowidar · Graphic Designer & Vector Artist"
+  },
+  "theme": {
+    "bg": "#0d0d0f",
+    "bg2": "#131316",
+    "surface": "#17171a",
+    "burg": "#6b1e2e",
+    "burg2": "#7d2436",
+    "burg3": "#2a0e16",
+    "panel2": "#4d1522",
+    "panel3": "#260c12",
+    "glow": "#3a1220",
+    "gold": "#c8a96a",
+    "ink": "#f2efea",
+    "soft": "#cdc7bd",
+    "muted": "#9c948a",
+    "line": "#26262b"
   }
 }

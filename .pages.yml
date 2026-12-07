@@ -316,3 +316,49 @@ content:
     - name: latin
       label: السطر اللاتيني
       type: string
+  - name: theme
+    label: الألوان
+    type: object
+    fields:
+    - name: bg
+      label: خلفية الصفحة
+      type: string
+    - name: bg2
+      label: خلفية ثانوية (أقسام)
+      type: string
+    - name: surface
+      label: سطح الكروت
+      type: string
+    - name: burg
+      label: العنابي
+      type: string
+    - name: burg2
+      label: عنابي فاتح
+      type: string
+    - name: burg3
+      label: عنابي غامق
+      type: string
+    - name: panel2
+      label: 'لوحة الصورة: منتصف التدرج'
+      type: string
+    - name: panel3
+      label: 'لوحة الصورة: نهاية التدرج'
+      type: string
+    - name: glow
+      label: توهج العنابي
+      type: string
+    - name: gold
+      label: الذهبي
+      type: string
+    - name: ink
+      label: لون النص
+      type: string
+    - name: soft
+      label: نص ثانوي
+      type: string
+    - name: muted
+      label: نص خافت
+      type: string
+    - name: line
+      label: لون الخطوط الفاصلة
+      type: string

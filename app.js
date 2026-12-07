@@ -231,7 +231,38 @@
         );
     }
 
+    var THEME_VARS = {
+        bg: '--pf-bg', bg2: '--pf-bg-2', surface: '--pf-surface',
+        burg: '--pf-burg', burg2: '--pf-burg-2', burg3: '--pf-burg-3',
+        panel2: '--pf-panel-2', panel3: '--pf-panel-3', glow: '--pf-glow',
+        gold: '--pf-gold', ink: '--pf-ink', soft: '--pf-soft',
+        muted: '--pf-muted', line: '--pf-line'
+    };
+    var THEME_RGB = { bg: 1, burg: 1, gold: 1, ink: 1, glow: 1 };
+
+    function hexToRgb(hex) {
+        var h = String(hex || '').trim().replace(/^#/, '');
+        if (h.length === 3) h = h.charAt(0) + h.charAt(0) + h.charAt(1) + h.charAt(1) + h.charAt(2) + h.charAt(2);
+        if (!/^[0-9a-fA-F]{6}$/.test(h)) return null;
+        return parseInt(h.slice(0, 2), 16) + ', ' + parseInt(h.slice(2, 4), 16) + ', ' + parseInt(h.slice(4, 6), 16);
+    }
+
+    function applyTheme(t) {
+        if (!t) return;
+        var root = document.documentElement;
+        Object.keys(THEME_VARS).forEach(function (k) {
+            var v = t[k];
+            if (!v) return;
+            root.style.setProperty(THEME_VARS[k], v);
+            if (THEME_RGB[k]) {
+                var rgb = hexToRgb(v);
+                if (rgb) root.style.setProperty(THEME_VARS[k] + '-rgb', rgb);
+            }
+        });
+    }
+
     function render(d) {
+        applyTheme(d.theme);
         var page = el('div', { class: 'pf-page', dir: 'rtl', lang: 'ar' },
             header(d.header),
             el('main', { id: 'top' },
